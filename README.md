@@ -7,7 +7,7 @@
 **I build dependable software by understanding how systems behave under failure, load, and real-world constraints.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://dev-portfolio-delta-six.vercel.app/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-374151?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12iyX98qthmGT-vf0R3WulWh8KXZa9qT/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-PDF-374151?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12iyX98qthmGT-vf0R3WulWh8KXZa9qT-/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/here-is-dev007/)
 
 <img src="https://komarev.com/ghpvc/?username=devkumar-web&label=Profile%20views&color=64748b&style=flat-square" alt="Profile views" />
